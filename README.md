@@ -82,6 +82,12 @@ Scatter Plot - Country Salary Map
 
 ------------------------------------------------------------------------
 
+## Dashbaord
+<img width="1194" height="684" alt="Dashboard" src="https://github.com/user-attachments/assets/67bb76a9-4e23-4e45-86bf-458293c6183f" />
+
+
+------------------------------------------------------------------------
+
 ## 📁 Repository Structure
 
     AI-Job-Market-Dashboard/
@@ -122,4 +128,4 @@ Data-driven decision making
 
 ## 👨‍💻 Author
 
-Your Name
+Divya Murugan
